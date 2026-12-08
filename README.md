@@ -2,9 +2,6 @@
 
 A full-stack Airbnb clone built with the MERN stack.
 
-## 🔗 Live Demo
-[https://wanderlust-fedr.onrender.com/listings](https://wanderlust-fedr.onrender.com/listings)
-
 ## 🛠️ Tech Stack
 - **Backend:** Node.js, Express.js
 - **Database:** MongoDB Atlas
